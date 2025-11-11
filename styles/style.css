@@ -1,0 +1,232 @@
+@font-face {
+    font-family: 'Cairo';
+    src: url("../assets/fonts/cairo/Cairo-Bold.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url("../assets/fonts/cairo/Cairo-SemiBold.ttf");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url("../assets/fonts/cairo/Cairo-Regular.ttf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url("../assets/fonts/cairo/Cairo-Light.ttf");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Charmonman';
+    src: url("../assets/fonts/charmonman/Charmonman-Regular.ttf");
+    font-weight: 400;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: hsl(201, 53%, 20%);
+    --secondary-color: hsl(0, 0%, 100%);
+    --text-color: hsl(0, 0%, 0%);
+    --font-family: 'Arial', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Cairo";
+}
+
+header {
+    padding: 2rem 5rem;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+h2 {
+    font-size: 5rem;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+p {
+    font-size: 2rem;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 2rem;
+}
+
+
+.header-image {
+    width: 50px;
+    height: 50px;
+}
+
+.main-image {
+    width: 49.4rem;
+    height: 31.8rem;
+}
+
+header,
+.logo,
+.nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.main-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9rem;
+}
+
+.main-section>div>span:first-child {
+    font-size: 2.5rem;
+    color: var(--text-color);
+}
+
+.main-section-text>span:first-child {
+    font-family: "Charmomman";
+}
+
+.main-links {
+    margin-top: 4rem;
+}
+
+.main-links>a:first-child {
+    margin-right: 2rem;
+    padding: 1.2rem 1.3rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-radius: 1.6rem;
+}
+
+.main-links>a:first-child:hover {
+    transform: translate(-0.2rem, -0.2rem);
+}
+
+.main-links>a:nth-child(2) {
+    margin-right: 2rem;
+    padding: 1.2rem 1.3rem;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 1.6rem;
+}
+
+.main-links>a:nth-child(2):hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+section {
+    width: 75%;
+    margin-inline: auto;
+    margin-top: 10rem;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--secondary-color);
+    -webkit-text-stroke: 2px var(--primary-color);
+}
+
+footer {
+
+    padding: 2rem;
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.my-skills>ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.my-skills>ul>li {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 1.2rem 1.3rem;
+    border-radius: 1.6rem;
+    font-size: 2rem;
+}
+
+.education-image {
+    width: 16.3rem;
+    height: 16.3rem;
+    margin-bottom: 1rem;
+}
+
+.education {
+    margin-top: 6rem;
+    display: flex;
+    gap: 3.2rem;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    font-size: 2rem;
+    margin-bottom: 5rem;
+}
+
+form>fieldset {
+    border: 1px solid var(--primary-color);
+    padding: 2rem;
+    border-radius: 1.6rem;
+}
+
+@media (max-width: 768px) {
+
+    .main-image,
+    .education-image,
+    .nav ul {
+        display: none;
+    }
+
+
+    .main-links {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+}
